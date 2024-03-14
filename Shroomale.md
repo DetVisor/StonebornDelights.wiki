@@ -1,6 +1,8 @@
 ## **Shroomale, the basic of basics**
 
 > _"A flavorful ale first homebrewed by stoneborn miners. Its ingredients make for a potent, intoxicating drink that's perfect for chasing down tavern fare. Many of its heaviest drinkers swear by their beard that it steadies their aim, usually while they slur over their own words."_
+<br />
+<br />
 
 <img align="right" src="https://github.com/DetVisor/StonebornDelights/assets/113966499/291c3f97-6950-426d-89bb-94f2bebd6fee">
  
