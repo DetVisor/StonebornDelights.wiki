@@ -15,6 +15,8 @@ Shroomale is one of the weakest drinks of the mod but it has the unique effect o
 
 
 
+***
+
 
 | Severity| ShootingAccuracyPawn | socialFightChanceFactor | Manipulation | Moving | Mood |
 |:--------|---------------|-------------|--------|--------|--------|
