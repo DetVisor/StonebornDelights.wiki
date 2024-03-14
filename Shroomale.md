@@ -11,11 +11,6 @@ And it makes pawns oddly good at shootin'.
 
 Shroomale is one of the weakest drinks of the mod but it has the unique effect of raising shooting accuracy as inebriation severity goes up.
 
-<br />
-<br />
-<br />
-<br />
-
 | Severity| ShootingAccuracyPawn | socialFightChanceFactor | Manipulation | Moving | Mood |
 |:--------|---------------|-------------|--------|--------|--------|
 |Warm| 2.0| 1.7| -0.02 | None| +8 |
