@@ -1,1 +1,1 @@
-A
+This is the list of all the content in the mod from magic flying bugs to magma beer.
