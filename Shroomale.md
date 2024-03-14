@@ -9,6 +9,7 @@ Shroomale is your quintessential dwarven beverage, their water if you may, it's 
 And it makes pawns oddly good at shootin'.
 
 Shroomale is one of the weakest drinks of the mod but it has the unique effect of raising shooting accuracy as inebriation severity goes up.
+<br clear="left"/>
 
 | Severity| ShootingAccuracyPawn | socialFightChanceFactor | Manipulation | Moving | Mood |
 |:--------|---------------|-------------|--------|--------|--------|
