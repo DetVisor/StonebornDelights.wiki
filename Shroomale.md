@@ -4,7 +4,7 @@
 <br />
 <br />
 <br clear="right"/>
-<img align="right" src="https://github.com/DetVisor/StonebornDelights/assets/113966499/291c3f97-6950-426d-89bb-94f2bebd6fee">
+<img align="right" width="200px" src="https://github.com/DetVisor/StonebornDelights/assets/113966499/291c3f97-6950-426d-89bb-94f2bebd6fee">
  
 Shroomale is your quintessential dwarven beverage, their water if you may, it's simple, it's light and it's delectable. 
 And it makes pawns oddly good at shootin'.
