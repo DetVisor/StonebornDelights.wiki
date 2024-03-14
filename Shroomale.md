@@ -10,6 +10,7 @@ Shroomale is your quintessential dwarven beverage, their water if you may, it's 
 And it makes pawns oddly good at shootin'.
 
 Shroomale is one of the weakest drinks of the mod but it has the unique effect of raising shooting accuracy as inebriation severity goes up.
+It is easily one of the easiest drugs to acquire and fittingly it's the mascot/icon of the mod, even held Drillmaster Drigford in the storyteller-like piece used on the modpage.
 <br clear="left"/>
 
 | Severity| ShootingAccuracyPawn | socialFightChanceFactor | Manipulation | Moving | Mood |
