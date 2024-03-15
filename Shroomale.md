@@ -1,4 +1,4 @@
-## **Shroomale, the basic of basics**
+## **Shroomale**
 
 > _"A flavorful ale first homebrewed by stoneborn miners. Its ingredients make for a potent, intoxicating drink that's perfect for chasing down tavern fare. Many of its heaviest drinkers swear by their beard that it steadies their aim, usually while they slur over their own words."_
 
