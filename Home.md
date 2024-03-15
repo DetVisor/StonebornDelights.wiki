@@ -14,4 +14,4 @@ What the mod adds:
 * Glimmerquartz, a naturally occurring sweet mineral which gives quite the sugar rush to pawns.
 * Feys, mysterious insectoids that are attracted to the brewing process, they can occasionally spawn when drinks are taken out of a cask.
 * Feywings, obtained from the aforementioned feys, they can be rolled into psychic and hallucinogenic blunts.
-* Alkahest, an odd drug used by high stoneborn aristocracy. Great for feasts and parties.
+* Alkahest, an odd drug used by high stoneborn aristocracy. Great for feasts and parties. Very addictive.
